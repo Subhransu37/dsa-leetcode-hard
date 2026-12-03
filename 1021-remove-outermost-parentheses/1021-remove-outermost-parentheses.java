@@ -12,8 +12,8 @@ class Solution {
                 if(count  > 0)sb.append(s.charAt(i));
             }
         }
-        String ans = sb.toString();
-        return ans;
+    
+        return sb.toString();
     }
     
 }
