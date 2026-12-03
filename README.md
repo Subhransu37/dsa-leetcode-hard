@@ -175,4 +175,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [2305-fair-distribution-of-cookies](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2305-fair-distribution-of-cookies) |
+## String
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
