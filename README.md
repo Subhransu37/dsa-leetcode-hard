@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0229-majority-element-ii) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Union-Find
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0229-majority-element-ii) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Quicksort
 |  |
 | ------- |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Stack
 |  |
 | ------- |
