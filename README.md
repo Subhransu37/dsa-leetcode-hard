@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2295-replace-elements-in-an-array) |
 | [2305-fair-distribution-of-cookies](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2305-fair-distribution-of-cookies) |
 ## Two Pointers
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2295-replace-elements-in-an-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0229-majority-element-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2295-replace-elements-in-an-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
