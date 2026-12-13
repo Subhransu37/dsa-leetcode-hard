@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0410-split-array-largest-sum) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
