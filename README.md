@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0088-merge-sorted-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0152-maximum-product-subarray) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -203,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Subhransu37/dsa-leetcode-hard/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
